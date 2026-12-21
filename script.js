@@ -1,5 +1,5 @@
 // Edit this list to change categories and hobbies.
-const SITE = '[Site name]';
+const SITE = 'Test';
 const categories = { 'category-1': '[Category 1]', 'category-2': '[Category 2]', 'category-3': '[Category 3]' };
 const hobbies = [];
 [7, 2, 1].forEach((count, c) => {
