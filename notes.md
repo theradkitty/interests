@@ -1,0 +1,1 @@
+I don't want to have the picture structure determined by the java script code. I want it to be custom for each page.
